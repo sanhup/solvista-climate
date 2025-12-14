@@ -1,0 +1,12 @@
+services:
+  solvista_climate:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: solvista-climate:latest
+    container_name: solvista_climate_app
+    tty: true
+    stdin_open: true
+    ports:
+      - "8000:8000"
+    restart: unless-stopped

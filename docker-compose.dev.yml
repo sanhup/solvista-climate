@@ -1,0 +1,11 @@
+services:
+  solvista_climate:
+    image: solvista-climate:latest
+    container_name: solvista_climate_app
+    tty: true
+    stdin_open: true
+    volumes:
+      - ./src:/app
+    ports:
+      - "8000:8000"
+    restart: unless-stopped

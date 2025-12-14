@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "solvista-viessmann",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
